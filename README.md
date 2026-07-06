@@ -31,28 +31,25 @@ This project simulates a stream of credit card transactions, processes them in r
 ## Architecture
 
 ```
-                +--------------------+
-                |   producer.py      |
-                | Transaction Stream |
-                +---------+----------+
+                   producer.py      
+                 Transaction Stream 
                           |
                           v
-                +--------------------+
-                |   Apache Kafka     |
-                | transactions topic |
-                +---------+----------+
+
+                   Apache Kafka     
+                  transactions topic 
                           |
                           v
-                +--------------------+
-                |   consumer.py      |
-                | Fraud Detection    |
-                +---------+----------+
+
+                   consumer.py      
+                 Fraud Detection    
+
                           |
                           v
-                +--------------------+
-                |    PostgreSQL      |
-                | Fraud Records      |
-                +--------------------+
+
+                    PostgreSQL      
+                 Fraud Records      
+
 ```
 
 ---
